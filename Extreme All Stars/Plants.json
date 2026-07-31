@@ -1,0 +1,83 @@
+{
+    "peadoodle": {
+        "name": "卡通豌豆",
+        "power": "attack",
+        "tier": 1,
+        "ability_name": "卡通力量",
+        "ability_codename": "doodlepea_specialattack",
+        "ability_desc": "它能发射出一大排卡通豌豆，造成巨大伤害。",
+        "obtain": "jianada"
+    },
+    "repeaterdoodle": {
+        "name": "双发卡通片射手",
+        "power": "attack",
+        "tier": 2,
+        "ability_name": "动画双魔法",
+        "ability_codename": "doodlepea_double",
+        "ability_desc": "使其造成的伤害翻倍",
+        "potions": 50
+    },
+    "gatlingpeadoodle": {
+        "name": "机枪卡通片射手",
+        "power": "attack",
+        "tier": 3,
+        "ability_name": "豌豆炸弹",
+        "ability_codename": "doodlepea_explosion",
+        "ability_desc": "特殊能力造成爆发性伤害。",
+        "potions": 5000
+    },
+    "powerfulpeashooter": {
+        "name": "强大的豌豆枪手",
+        "power": "attack",
+        "tier": 1,
+        "ability_name": "手榴弹袭击",
+        "ability_codename": "powerfulpeashooter_specialattack",
+        "ability_desc": "它向僵尸投掷3枚豌豆手雷。",
+        "obtain": "jianada"
+    },
+    "poisonpeapod": {
+        "name": "毒豌豆枪",
+        "power": "attack",
+        "tier": 2,
+        "ability_name": "军队力量",
+        "ability_codename": "powerfulpeashooter_firepeas",
+        "ability_desc": "它的子弹现在燃着火焰",
+        "potions": 50
+    },
+    "fivepeater": {
+        "name": "五颗长老豌豆",
+        "power": "attack",
+        "tier": 3,
+        "ability_name": "末日子弹",
+        "ability_codename": "powerfulpeashooter_ghostgrenade",
+        "ability_desc": "它的豌豆手雷会变成幻影手雷。",
+        "potions": 5000
+    },
+    "gravebuster": {
+        "name": "噬碑藤",
+        "power": "attack",
+        "tier": 1,
+        "ability_name": "吞食墓碑",
+        "ability_codename": "gravebuster_specialattack",
+        "ability_desc": "它能消灭所在行上的所有僵尸，并阻止该行在3个回合内进行召唤。",
+        "obtain": "jianada"
+    },
+    "gravebuster_pvz1": {
+        "name": "咬咬碑",
+        "power": "attack",
+        "tier": 2,
+        "ability_name": "墓地炸弹",
+        "ability_codename": "gravebuster_explodegraves",
+        "ability_desc": "使用特殊能力后，其他路上的僵尸会爆炸。",
+        "potions": 50
+    },
+    "birthdaygravebuster": {
+        "name": "派对派对碑",
+        "power": "attack",
+        "tier": 3,
+        "ability_name": "食肉墓地",
+        "ability_codename": "gravebuster_zombiesummon",
+        "ability_desc": "被击杀时，它会召唤一个属于你的僵尸。",
+        "potions": 5000
+    }
+}
